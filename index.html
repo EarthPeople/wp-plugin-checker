@@ -12,6 +12,16 @@
 	<meta property="og:description" content="Detect WordPress Plugins on (almost) any WordPress powered site" />
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://wppluginchecker.earthpeople.se/" />
+
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-R8C1EJX1XG"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-R8C1EJX1XG');
+	</script>
 </head>
 <body>
 
@@ -567,7 +577,7 @@
 	  	<h5>26 aug 2026</h5>
 	  	<ul>
 	  		<li>Fixed mixed content: jQuery is loaded over https and sites are checked over https by default, so the tool works on https again.</li>
-	  		<li>Removed the Facebook, Twitter and Google+ buttons and the old Google Analytics tracking. All of them were dead.</li>
+	  		<li>Removed the Facebook, Twitter and Google+ buttons and the old Google Analytics tracking. All of them were dead. Analytics is back on a current GA4 property.</li>
 	  		<li>Refreshed the list of the 50 most popular plugins. The old list was from 2016 and missed everything that got big after that &#8211; Elementor, LiteSpeed Cache, Rank Math, WPForms and so on.</li>
 	  		<li>Trimmed the Earth People list down to the two plugins we still maintain, and merged it into one single list with ours on top.</li>
 	  	</ul>

@@ -112,8 +112,10 @@ Caveat when adding entries: `outputResult()` builds the selector as
   browsers keep serving the old one.
 - **Add a changelog entry** to the `#changelog` section in index.html for user-visible changes.
   Existing entries use `<h5>26 aug 2026</h5>` + `<ul>`.
-- No third-party widgets or trackers. Facebook, Twitter, Google+ and Universal Analytics were all
-  removed in 2026 once they died; do not reintroduce that class of thing.
+- No third-party social widgets. The Facebook, Twitter and Google+ buttons were removed in 2026
+  once they died; do not reintroduce that class of thing. Google Analytics is the one deliberate
+  exception — a GA4 property (`G-R8C1EJX1XG`) in the `<head>`, added 2026-08-26 to replace the
+  Universal Analytics snippet that stopped collecting in July 2023.
 
 ## Related
 
