@@ -115,10 +115,17 @@ body {
 
 .popular-plugins-list li {
 	margin-bottom: .5em;
+	break-inside: avoid;
 }
 
 /* Responsive: Portrait tablets and up */
 @media screen and (min-width: 768px) {
+
+  /* One list, but keep it from running the whole page long */
+  .popular-plugins-list {
+  	columns: 2;
+  	column-gap: 2.5em;
+  }
 
   .header,
   .marketing,
