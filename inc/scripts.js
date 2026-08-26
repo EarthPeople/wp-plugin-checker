@@ -243,9 +243,11 @@ if (wpsite && wpsite.length) {
 	// Add to input field so it's easy to change
 	$("input[name='wordpress-site']").val(wpsite);
 
-	// Make sure it begins with http or https
+	// Make sure it begins with http or https.
+	// Default to https: this page is served over https, and a browser
+	// blocks requests to http:// from it as mixed content.
 	if (!wpsite.match("https?://")) {
-		wpsite = "http://" + wpsite;
+		wpsite = "https://" + wpsite;
 	}
 
 	js_output.append("<p><span class='js-checkSiteProgress progress'></span> Checking if <span class='js-wpsite'></span> is a WordPress site.</p>");

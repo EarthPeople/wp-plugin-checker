@@ -117,17 +117,6 @@ body {
 	margin-bottom: .5em;
 }
 
-.share-oh-please-share {
-	display: none;
-	position: fixed;
-	top: 60px;
-	right: 20px;
-	opacity: .5;
-}
-.share-oh-please-share:hover {
-	opacity: 1;
-}
-
 /* Responsive: Portrait tablets and up */
 @media screen and (min-width: 768px) {
 
@@ -140,9 +129,5 @@ body {
 
   .header {
 	margin-bottom: 30px;
-  }
-
-  .share-oh-please-share {
-  	display: block;
   }
 }
