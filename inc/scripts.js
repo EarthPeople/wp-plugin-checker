@@ -171,7 +171,7 @@ function check_for_plugins_in(site_and_path) {
 				var plugin_info_li = plugins.filter("[data-plugin-slug=" + plugin_slug + "]");
 				if (plugin_info_li.length) {
 					plugins_list_html += "<li>";
-					plugins_list_html += "<a target='_blank' href='" + plugin_info_li.find("a").attr("href") + "'>" + plugin_info_li.text() + "</a>";
+					plugins_list_html += "<a target='_blank' href='" + plugin_info_li.find("a").attr("href") + "'>" + plugin_info_li.find("a").text() + "</a>";
 					var plugin_description = plugin_info_li.data("plugin-description");
 					if (plugin_description)
 						plugins_list_html += "<br>" + plugin_description;
